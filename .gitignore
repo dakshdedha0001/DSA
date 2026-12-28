@@ -1,0 +1,5 @@
+# Local tools, not part of the notes
+visualizer/
+.claude/
+__pycache__/
+.DS_Store
