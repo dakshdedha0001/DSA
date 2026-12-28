@@ -8,10 +8,11 @@ that I can revise it later without having to work it out again.
 
 ## Progress
 
-**Solved: 0 / 150**
+**Solved: 1 / 150**
 
 | # | Question | Topic | Difficulty | Time | Space | File |
 |---|----------|-------|------------|------|-------|------|
+| 1 | Contains Duplicate | Arrays & Hashing | Easy | O(n) | O(n) | [question_001_contains_duplicate.py](question_001_contains_duplicate.py) |
 
 ## What each file contains
 
@@ -24,12 +25,13 @@ with everything in this order:
 4. **Line by line**: what each line of the code does
 5. **What I used and why**: the data structure or technique, and the reason for it
 6. **Complexity**: time and space, with the reasoning
-7. **Test cases**: normal inputs and edge cases
+7. **Other ways to solve it**: how the alternatives compare
+8. **Test cases**: normal inputs and edge cases
 
 ## Running a solution
 
 You only need Python 3. Running a file runs its test cases:
 
 ```bash
-python3 question_<number>_<short_name>.py
+python3 question_001_contains_duplicate.py
 ```
