@@ -8,11 +8,12 @@ notes that I can revise it later without having to work it out again.
 
 ## Progress
 
-**Solved: 1 / 150**
+**Solved: 2 / 150**
 
 | # | Question | Topic | Difficulty | Time | Space | Notes |
 |---|----------|-------|------------|------|-------|------|
 | 1 | Contains Duplicate | Arrays & Hashing | Easy | O(n) | O(n) | [Open](question_001_contains_duplicate) |
+| 2 | Valid Anagram | Arrays & Hashing | Easy | O(n) | O(1) | [Open](question_002_valid_anagram) |
 
 ## How it is organised
 
