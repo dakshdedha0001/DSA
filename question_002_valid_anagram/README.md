@@ -26,10 +26,7 @@ class Solution:
         for i in range(len(s)):
             countS[s[i]] = 1 + countS.get(s[i], 0)
             countT[t[i]] = 1 + countT.get(t[i], 0)
-        for c in countS:
-            if countS != countT:
-                return False
-        return True
+        return countS == countT
 ```
 
 ## Explanation
@@ -59,18 +56,13 @@ Count how many times each letter comes in both strings, then compare the counts.
 | `for i in range(len(s)):` | Both strings have the same length, so one loop works for both |
 | `countS[s[i]] = 1 + countS.get(s[i], 0)` | Adds 1 to the count of this letter of `s` |
 | `countT[t[i]] = 1 + countT.get(t[i], 0)` | Does the same for `t` |
-| `if countS != countT:` | Checks if the counts are different, and if so returns `False` |
-| `return True` | The counts are the same, so it is an anagram |
+| `return countS == countT` | `True` if both dictionaries have the same letters and counts, otherwise `False` |
 
 **What does `.get(s[i], 0)` do?** It gives the old count of the letter. If the letter is not in
 the dictionary yet, it gives `0`. Writing `countS[s[i]]` for a new letter would give a `KeyError`.
 
-**The last loop is not really needed.** `countS != countT` already compares the full dictionaries,
-so checking it once is enough. The last loop and `return True` can be written in one line:
-
-```python
-return countS == countT
-```
+**Why is there no loop at the end?** `==` compares the full dictionaries in one go: every letter
+and its count. The order of the letters does not matter.
 
 ## What I used and why
 
